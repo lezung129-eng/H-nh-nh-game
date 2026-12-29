@@ -1,0 +1,6 @@
+{
+  "name": "SpriteRig",
+  "description": "Công cụ tối giản làm chuyển động nhân vật game 2D từ ảnh PNG và layer, xuất sprite sheet PNG + JSON dùng ngay cho game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
